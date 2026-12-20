@@ -1,6 +1,6 @@
 
 pkgname=paintdotnet-wine
-pkgver=5.200.9810.36543
+pkgver=5.201.9838.36058
 pkgrel=1
 pkgdesc="Paint.NET running under Wine with DXVK"
 arch=('x86_64')

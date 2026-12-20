@@ -241,7 +241,8 @@ parse_file_path() {
 export WINEPREFIX="$PREFIX"
 export WINEARCH=win64
 export WINEDEBUG=-all
-export WINEDLLOVERRIDES="mshtml=;mscoree=d"
+export WINEDLLOVERRIDES="mshtml=;mscoree=d;d3dcompiler_47=n;d3d11;dxgi=b"
+export MESA_VK_WSI_PRESENT_MODE=immediate
 
 # Parse all arguments (safely handles zero arguments)
 parse_file_path "$@" || exit 1
